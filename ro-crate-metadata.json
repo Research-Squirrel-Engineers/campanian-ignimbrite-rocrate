@@ -44,11 +44,14 @@
         }
       ],
       "codeRepository": {
-        "@id": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD"
+        "@id": "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-rocrate"
       },
       "isBasedOn": [
         {
           "@id": "https://doi.org/10.5281/zenodo.18814640"
+        },
+        {
+          "@id": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD"
         }
       ],
       "hasPart": [
@@ -62,7 +65,13 @@
       "mainEntity": {
         "@id": "rdf/ci_findspots.ttl"
       },
-      "version": "eec8fe52166ae8053b82b3f8a4b97d61dd9a9f1f"
+      "version": "1.0.0",
+      "identifier": "https://doi.org/10.5281/zenodo.25293888",
+      "sameAs": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25293887"
+        }
+      ]
     },
     {
       "@id": "rdf/ci_findspots.ttl",
@@ -151,6 +160,21 @@
       "familyName": "Schenk",
       "name": "Fiona Schenk",
       "affiliation": "Johannes Gutenberg-Universität, Mainz, Germany"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.25293888",
+      "@type": "CreativeWork",
+      "name": "Campanian Ignimbrite findspots as RO-Crate, v1.0.0"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.25293887",
+      "@type": "CreativeWork",
+      "name": "Campanian Ignimbrite findspots as RO-Crate (all versions)"
+    },
+    {
+      "@id": "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-rocrate",
+      "@type": "SoftwareSourceCode",
+      "name": "campanian-ignimbrite-rocrate (GitHub)"
     }
   ]
 }

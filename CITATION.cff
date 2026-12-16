@@ -11,8 +11,17 @@ authors:
     given-names: Fiona
     orcid: https://orcid.org/0009-0008-2877-3204
     affiliation: "Johannes Gutenberg-Universität, Mainz, Germany"
+version: 1.0.0
+date-released: 2026-12-16
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25293887
+    description: Concept DOI, all versions
+  - type: doi
+    value: 10.5281/zenodo.25293888
+    description: Version v1.0.0
 license: CC-BY-4.0
-repository-code: "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD"
+repository-code: "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-rocrate"
 keywords: ["Campanian Ignimbrite", "Linked Open Data", "RO-Crate", "FAIR Digital Object"]
 references:
   - type: software

@@ -29,14 +29,15 @@
     },
     {
       "relation": "isSupplementTo",
-      "identifier": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD",
+      "identifier": "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-rocrate",
       "scheme": "url"
     },
     {
       "relation": "isDerivedFrom",
-      "identifier": "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-geo",
+      "identifier": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD",
       "scheme": "url"
     }
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "version": "1.0.0"
 }

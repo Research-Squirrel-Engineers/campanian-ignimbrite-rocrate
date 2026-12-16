@@ -1,5 +1,9 @@
 # Campanian Ignimbrite findspots as RO-Crate
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25293887.svg)](https://doi.org/10.5281/zenodo.25293887)
+
+Concept DOI (all versions): [10.5281/zenodo.25293887](https://doi.org/10.5281/zenodo.25293887); version v1.0.0: [10.5281/zenodo.25293888](https://doi.org/10.5281/zenodo.25293888)
+
 FAIR Digital Object (RO-Crate 1.1) packaging the CIDOC CRM / Fuzzy Spatial Linking Turtle graph of Campanian Ignimbrite (CI) findspots.
 
 - `ro-crate-metadata.json`: crate metadata (authors, licence, file hashes, triple counts)
