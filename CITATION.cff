@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+type: dataset
+title: "Campanian Ignimbrite findspots (RDF graph) as RO-Crate"
+authors:
+  - family-names: Thiery
+    given-names: Florian
+    orcid: https://orcid.org/0000-0002-3246-3531
+    affiliation: "Research Squirrel Engineers, Mainz, Germany"
+  - family-names: Schenk
+    given-names: Fiona
+    orcid: https://orcid.org/0009-0008-2877-3204
+    affiliation: "Johannes Gutenberg-Universität, Mainz, Germany"
+license: CC-BY-4.0
+repository-code: "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD"
+keywords: ["Campanian Ignimbrite", "Linked Open Data", "RO-Crate", "FAIR Digital Object"]
+references:
+  - type: software
+    title: "GeoScience-FAIRification-LOD"
+    doi: 10.5281/zenodo.18814640
+    authors:
+      - family-names: Thiery
+        given-names: Florian

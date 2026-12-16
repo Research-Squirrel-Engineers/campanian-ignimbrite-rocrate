@@ -1,0 +1,4 @@
+{"commit":"eec8fe52166ae8053b82b3f8a4b97d61dd9a9f1f",
+ "files":[
+  {"src":"CI/rdf/ci_findspots.ttl","path":"rdf/ci_findspots.ttl","name":"ci_findspots.ttl","description":"CI findspot instance data (12 archaeological findspots, CIDOC CRM)."},
+  {"src":"CI/rdf/ci_site_annotations.ttl","path":"rdf/ci_site_annotations.ttl","name":"ci_site_annotations.ttl","description":"Site annotations for the CI findspots."}]}

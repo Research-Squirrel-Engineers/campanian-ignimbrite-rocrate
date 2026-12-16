@@ -1,0 +1,156 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Campanian Ignimbrite findspots (RDF graph)",
+      "description": "RDF (Turtle) graph of Campanian Ignimbrite (CI) archaeological findspots and site annotations, modelled with CIDOC CRM and the Fuzzy Spatial Linking (fsl) ontology. Packaged as an RO-Crate to serve as a FAIR Digital Object.",
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "datePublished": "2026-12-16",
+      "keywords": [
+        "Campanian Ignimbrite",
+        "Linked Open Data",
+        "CIDOC CRM",
+        "Fuzzy Spatial Linking",
+        "FAIR Digital Object"
+      ],
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-3246-3531"
+        },
+        {
+          "@id": "https://orcid.org/0009-0008-2877-3204"
+        }
+      ],
+      "creator": [
+        {
+          "@id": "https://orcid.org/0000-0002-3246-3531"
+        },
+        {
+          "@id": "https://orcid.org/0009-0008-2877-3204"
+        }
+      ],
+      "codeRepository": {
+        "@id": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD"
+      },
+      "isBasedOn": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.18814640"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "rdf/ci_findspots.ttl"
+        },
+        {
+          "@id": "rdf/ci_site_annotations.ttl"
+        }
+      ],
+      "mainEntity": {
+        "@id": "rdf/ci_findspots.ttl"
+      },
+      "version": "eec8fe52166ae8053b82b3f8a4b97d61dd9a9f1f"
+    },
+    {
+      "@id": "rdf/ci_findspots.ttl",
+      "@type": "File",
+      "name": "ci_findspots.ttl",
+      "description": "CI findspot instance data (12 archaeological findspots, CIDOC CRM).",
+      "encodingFormat": "text/turtle",
+      "contentSize": "185001",
+      "sha256": "971bd62792ba70eada3dfd017951735c5374d323bbf669d66dbe6e2ac8e17da4",
+      "conformsTo": [
+        {
+          "@id": "http://fuzzy-sl.squirrel.link/ontology/"
+        }
+      ],
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "additionalProperty": {
+        "@id": "#triples-0"
+      }
+    },
+    {
+      "@id": "#triples-0",
+      "@type": "PropertyValue",
+      "name": "RDF triples",
+      "value": 3364
+    },
+    {
+      "@id": "rdf/ci_site_annotations.ttl",
+      "@type": "File",
+      "name": "ci_site_annotations.ttl",
+      "description": "Site annotations for the CI findspots.",
+      "encodingFormat": "text/turtle",
+      "contentSize": "4340",
+      "sha256": "8a13134ac63253101afd76d7370a55b2ddd454d882a38cb0c19aabde7b3460c6",
+      "conformsTo": [
+        {
+          "@id": "http://fuzzy-sl.squirrel.link/ontology/"
+        }
+      ],
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "additionalProperty": {
+        "@id": "#triples-1"
+      }
+    },
+    {
+      "@id": "#triples-1",
+      "@type": "PropertyValue",
+      "name": "RDF triples",
+      "value": 64
+    },
+    {
+      "@id": "https://creativecommons.org/licenses/by/4.0/",
+      "@type": "CreativeWork",
+      "name": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "@id": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD",
+      "@type": "SoftwareSourceCode",
+      "name": "GeoScience-FAIRification-LOD (GitHub)"
+    },
+    {
+      "@id": "http://fuzzy-sl.squirrel.link/ontology/",
+      "@type": "CreativeWork",
+      "name": "Fuzzy Spatial Linking ontology (fsl)"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.18814640",
+      "@type": "CreativeWork",
+      "name": "GeoScience-FAIRification-LOD (Zenodo concept record)"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-3246-3531",
+      "@type": "Person",
+      "givenName": "Florian",
+      "familyName": "Thiery",
+      "name": "Florian Thiery",
+      "affiliation": "Research Squirrel Engineers, Mainz, Germany"
+    },
+    {
+      "@id": "https://orcid.org/0009-0008-2877-3204",
+      "@type": "Person",
+      "givenName": "Fiona",
+      "familyName": "Schenk",
+      "name": "Fiona Schenk",
+      "affiliation": "Johannes Gutenberg-Universität, Mainz, Germany"
+    }
+  ]
+}

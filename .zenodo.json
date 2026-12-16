@@ -1,0 +1,42 @@
+{
+  "upload_type": "dataset",
+  "title": "Campanian Ignimbrite findspots (RDF graph) as RO-Crate",
+  "description": "RO-Crate (RO-Crate 1.1) packaging the CIDOC CRM / fsl Turtle graph of Campanian Ignimbrite findspots (ci_findspots.ttl, ci_site_annotations.ttl) from GeoScience-FAIRification-LOD, commit eec8fe5, as a FAIR Digital Object.",
+  "creators": [
+    {
+      "name": "Thiery, Florian",
+      "orcid": "0000-0002-3246-3531",
+      "affiliation": "Research Squirrel Engineers, Mainz, Germany"
+    },
+    {
+      "name": "Schenk, Fiona",
+      "orcid": "0009-0008-2877-3204",
+      "affiliation": "Johannes Gutenberg-Universität, Mainz, Germany"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Campanian Ignimbrite",
+    "Linked Open Data",
+    "RO-Crate",
+    "FAIR Digital Object"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "10.5281/zenodo.18814640",
+      "scheme": "doi"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Research-Squirrel-Engineers/GeoScience-FAIRification-LOD",
+      "scheme": "url"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/Research-Squirrel-Engineers/campanian-ignimbrite-geo",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}
